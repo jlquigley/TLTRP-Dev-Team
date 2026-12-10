@@ -813,6 +813,38 @@ Smokes.Consumables = {
         },
         checkMask             = true, -- if true will check if player is wearing a mask
         },
+	chewingtobacco_wintergreen_berry = {
+        removethirst          = 0,
+        removehunger          = 0,
+        removestamina         = 0,
+        removehealth          = 0,
+        addhealth             = 0,
+        addstamina            = 0,
+        addhunger             = 0,
+        addthirst             = 0,
+        addgooldstaminaInner  = 0,
+        addgooldstaminaOutter = 0,
+        addgoldhealthInner    = 0,
+        addgoldhealthOutter   = 0,
+        animationtype         = "chewingtobacco",
+        description           = "",    -- provide a custom description for this item
+        TimesUsed             = 15,
+        requiredItem          = false, -- like matches or a lighter {"itemname",add more}
+        removeRequiredItem    = false, -- should it remove the required item after use ?
+        addAddiction          = 0,    -- max is 100
+        removeStress          = 50,
+        effects               = {
+            stopEffect = false, -- to stop effect add duration in miliseconds
+            addEffect = false,  -- effect name
+            effectName = "",    -- effect name
+        },
+        sounds                = {
+            addSound = false,
+            soundName = "Core_Fill_Up",
+            soundRef = "Consumption_Sounds"
+        },
+        checkMask             = true, -- if true will check if player is wearing a mask
+        },
     chewingtobacco_maple_syrup = {
         removethirst          = 0,
         removehunger          = 0,
